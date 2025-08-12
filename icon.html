@@ -1,0 +1,24 @@
+<div class="hamburger">
+  <div @ngIfWidth>
+    <div class="hamburger__text" [class.hamburger__text--active]="active">
+      {{text(translations.headerMenu)}}
+    </div>
+  </div>
+
+  <div class="hamburger__lines">
+
+    <div class="hamburger__line hamburger__line--top"
+    [class.active]="active"
+    [class.inactive]="active === false"></div>
+  
+    <div class="hamburger__line hamburger__line--middle"
+    [class.active]="active"
+    [class.inactive]="active === false"></div>
+  
+    <div class="hamburger__line hamburger__line--bottom"
+    [class.active]="active"
+    [class.inactive]="active === false"></div>
+  
+  </div>
+</div>
+
